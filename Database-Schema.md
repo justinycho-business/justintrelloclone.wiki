@@ -54,6 +54,7 @@ id int [pk, increment] // auto-increment
 name varchar
 checklist_id int 
 content varchar
+completed boolean
 createdAt timestamp 
 updatedAt timestamp 
   
