@@ -1,16 +1,16 @@
 https://dbdiagram.io/d/60ee25644ed9be1c05cb7794
 
-// Creating tables 
-Table users { 
-id int [pk, increment] // auto-increment 
-email varchar
-username varchar
-hashedPassword varchar 
-session_token varchar [increment] 
-createdAt timestamp 
-updatedAt timestamp
+*// Creating tables 
+*Table users { 
+*id int [pk, increment] // auto-increment 
+*email varchar
+*username varchar
+*hashedPassword varchar 
+*session_token varchar [increment] 
+*createdAt timestamp 
+*updatedAt timestamp
 
-}
+*}
 
 Table boards { 
 id int [pk, increment] // auto-increment 
