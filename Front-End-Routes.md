@@ -3,7 +3,8 @@
 ## `/`
 
 * `GET /`
-This is a splash page that displays an attractive gif of trello, as well as a navigation bar with login/signup, logout, "My Boards" buttons. 
+This is a splash page that displays an attractive gif of trello, as well as a navigation bar with login/signup, logout, "Home/My Boards" buttons. 
+When logged in, this page displays a list of all of the user's boards in our database, as well as a navigation bar with login/signup, logout, "Home/My Boards" buttons. From this page, a user can access their individual `/board/:id` pages.
 
 
 
@@ -13,44 +14,21 @@ This is a splash page that displays an attractive gif of trello, as well as a na
 
 This page displays a log in form
 
-* `GET /login`
-* `POST /login`
-
 ## `/signup`
 
 This page displays a signup form.
 
-### Sign up page
-
-* `GET /signup`
-* `POST /signup`
-
-
-## `user/:id/boards`
-
-This page displays a list of all of the user's boards in our database, as well as a navigation bar with login/signup, logout, "My Account" buttons. From this page a user can access the individual `/board/:id` page.
-
-* `GET /board/:id`
 
 ## `/board/:id`
 
-This page displays an individual board with associated lists, as well as a navigation bar with login/signup, logout, "My Account" buttons. If time allows, there will be a graph displaying amount of cards for each list.
+This page displays an individual board with associated lists with associated cards, as well as a navigation bar with login/signup, logout, "My Account" buttons. If time allows, there will be a graph displaying amount of cards for each list.
 
-* `modal /lists/:id`
+* `modal for board edit/delete`
+* `modal for list edit/delete`
 
-## `/lists/:id`
+## `modal for card edit/delete`
 
-This modal window will allow a logged in user to view/edit/remove a list and its cards
+This is where you will be able to interact with checklists and bullets (full CRUD) 
 
-* `GET /list/:id`
 
-## `/card/:id`
-
-This modal window will allow a logged-in user to view/edit/remove a card and its checklists
-
-* `GET /checklist/:id`
-
-## `/checklist/:id`
-
-This modal window will allow a logged-in user to view/edit/remove a card and its checklists
 
