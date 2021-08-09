@@ -1,5 +1,6 @@
-![](/justin_trello_dbo.png)https://dbdiagram.io/d/60ee25644ed9be1c05cb7794
+https://dbdiagram.io/d/60ee25644ed9be1c05cb7794
 
+![database diagram](https://github.com/justinycho-business/justintrelloclone/blob/main/justin_trello_dbo.png)
 
 
 ```
