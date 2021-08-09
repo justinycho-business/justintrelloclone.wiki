@@ -1,6 +1,34 @@
 https://dbdiagram.io/d/60ee25644ed9be1c05cb7794
 
-Original Database Plan
+After restructuring Database tables for order:
+
+![restructured database diagram](https://github.com/justinycho-business/justintrelloclone/blob/main/after_adding_order.png)
+
+```
+Table lists { 
+id int [pk, increment] // auto-increment 
+name varchar
+board_id int
+order int // added for drag/drop
+createdAt timestamp 
+updatedAt timestamp 
+  
+}
+
+Table cards { 
+id int [pk, increment] // auto-increment 
+name varchar
+list_id int 
+order int // // added for drag/drop
+createdAt timestamp 
+updatedAt timestamp 
+  
+}
+```
+
+
+Original Database Plan:
+
 ![database diagram](https://github.com/justinycho-business/justintrelloclone/blob/main/justin_trello_dbo.png)
 
 
