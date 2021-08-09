@@ -1,5 +1,7 @@
 https://dbdiagram.io/d/60ee25644ed9be1c05cb7794
 
+![Justin Trello Database](/justin_trello_dbo.png)
+
 ```
 // Creating tables 
 Table users { 
