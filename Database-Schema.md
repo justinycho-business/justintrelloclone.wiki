@@ -1,6 +1,6 @@
 https://dbdiagram.io/d/60ee25644ed9be1c05cb7794
 
-``
+```
 // Creating tables 
 Table users { 
 id int [pk, increment] // auto-increment 
@@ -79,7 +79,7 @@ Ref: lists.id < cards.list_id
 Ref: cards.id < checklists.card_id
 // Checklists to bullets
 Ref: checklists.id < bullets.checklist_id
-``
+```
 
 
 `// Creating tables `
